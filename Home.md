@@ -6,9 +6,13 @@
 |Sl No|  Name |USN|
 |-----|-------|---|
 |01.| Sankalpa M|01fe21bec282|
-|02.|           |01fe21bec   |
+|02.| Prerana      |01fe21bec   |
 |03.|           |01fe21bec   |
 |04.|           |01fe21bec   |
+
+![How-to-Improve-Teamwork-and-Collaboration-Skills0A](https://user-images.githubusercontent.com/97287202/148643000-9bc12412-7157-4992-a8cd-a0e48dcaa8b6.jpeg)
+
+## *Engineering Exploration is a first-year engineering course designed with enduring outcomes of enhancing problem-solving skills, multidisciplinary engineering skills and promoting team work*.
 
 
 
