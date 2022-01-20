@@ -141,6 +141,12 @@ return distance;
 
 }
 
+# _Design of maze box_
 
+![Screenshot (142)](https://user-images.githubusercontent.com/97287202/150368644-42b776c5-8aae-4df4-aa49-3636fb76f326.png)
+
+
+
+![Screenshot (141)](https://user-images.githubusercontent.com/97287202/150368658-24518c1e-93da-4d03-b47c-15f0d9932591.png)
 
 
